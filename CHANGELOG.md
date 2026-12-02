@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.3 - 2026-12-02
+
+### Changed
+- Base image moved from the floating `python:3.12-slim` tag to `python:3.12.16-slim-trixie` (Debian 13), pinned by multi-arch index digest. The image build runs `apt-get upgrade` so Debian security fixes published after the base image (e.g. `apt`, `libzstd1`, `zlib1g`) are applied.
+
+### Unchanged
+- `/metrics`, Prometheus metric names, and the `/status` HTML/JSON fields.
+
 ## 0.2.2 - 2026-10-27
 
 ### Changed

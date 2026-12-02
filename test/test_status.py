@@ -202,7 +202,7 @@ def test_package_version_matches_pyproject():
 
     text = Path("pyproject.toml").read_text()
     assert f'version = "{app.__version__}"' in text
-    assert app.__version__ == "0.2.2"
+    assert app.__version__ == "0.2.3"
 
 
 def test_status_html_uses_shared_card_layout():
@@ -312,7 +312,7 @@ def test_json_shape_and_emvue_extras():
     assert payload["overall"] == "UP"
     assert payload["overall_phrase"] == "UP"
     assert payload["exporter"] == "prom_emvue"
-    assert payload["version"] == "0.2.2"
+    assert payload["version"] == "0.2.3"
     assert payload["mode"] == "Emporia Vue cloud API"
     assert payload["last_success_pt"] == "Oct 27, 2026 10:31:39 PT"
     assert payload["age_phrase"] == "21s ago"
